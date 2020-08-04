@@ -4,7 +4,6 @@
 
 TODO: Map which GPIOs these are connected to
 
-- kd018qqtbn009
 - Push buttons
 - Rotary encoders with push buttons
 - UART tele jack
@@ -18,6 +17,18 @@ STM32F103RCT6 - QFP64
 | --------|----------| --------------------------------- |
 | 29      | PB10     | USART3 TX - Tele jack on the side |
 | 30      | PB11     | USART3 RX - Tele jack on the side |
+
+### Display KD018QQTBN009 / ST7735S Controller
+
+Resolution: 128 x 160, 16b colors
+
+| Flex pin | MCU Pin | Function | Display function | MCU Peripheral |
+| -------- | ------- | -------- | ---------------- | ---- |
+| 31       | 17      | PA3      | WR(SPI-RS)       | |
+| 29       | 20      | PA4      | Reset            |  SPI1_NSS |
+| 28       | 21      | PA5      | Clock            |  SPI1_SCK |
+| 26       | 23      | PA7      | Serial in        |  D0 (32R) SPI1_MOSI |
+| 2-3      | 62      | PB9      | Backlight        | |
 
 
 # Main Unit
