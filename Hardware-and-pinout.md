@@ -4,7 +4,7 @@
 
 TODO: Map which GPIOs these are connected to
 
-- ST7735 probably
+- kd018qqtbn009
 - Push buttons
 - Rotary encoders with push buttons
 - UART tele jack
