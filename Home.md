@@ -4,9 +4,9 @@ This wiki contains information about the Xiegu G90 such as memory map, pinout an
 
 # Project status and mission
 
-This project has just started and is under active development. There is no real goal yet, however we are creating tools to enhance the firmware as of now. 
+The main goal of this project was to unlock the device for homebrew development. This has been achieved by finding a method to dump the embedded encryption key in the internal firmware.
 
-To eventually replace the firmware with a fully open source community firmware would be very nice.
+To eventually replace the firmware with a fully open source community firmware would be very nice, but nobody is actively working on this to our knowledge.
 
 # Project timeline
 
